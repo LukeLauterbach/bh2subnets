@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bh2subnets"
+version = "0.1.0"
+description = "Get a list of subnets from BloodHound and SharpHound computer data"
+requires-python = ">=3.8"
+dependencies = ["tqdm>=4"]
+
+[project.scripts]
+bh2subnets = "bh2subnets:cli"
+
+[tool.setuptools]
+py-modules = ["bh2subnets"]
